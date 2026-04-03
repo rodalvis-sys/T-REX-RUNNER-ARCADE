@@ -1,0 +1,29 @@
+{
+  "name": "t-rex-runner-arcade",
+  "version": "1.0.0",
+  "description": "Esta es una versión modificada que guarda el puntaje y tiene una lista de calificación como los antiguos arcade.",
+  "main": "main.js", 
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.atoky.trex.arcade",
+    "productName": "T-Rex Arcade",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "icon.ico"
+    }
+  },
+  "keywords": [],
+  "author": "Atoky",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^41.1.1",
+    "electron-builder": "^26.8.1"
+  }
+}
