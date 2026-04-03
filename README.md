@@ -1,7 +1,3 @@
-Aquí tienes el contenido para tu archivo **README.md**. Lo he organizado con una estructura clara y profesional, usando iconos y bloques de código para que se vea genial en GitHub o en cualquier visor de Markdown.
-
----
-
 # T-Rex Arcade: Nocturnal Edition 🦖🌑
 
 ### ¡Corre! ¡Salta! ¡No te choques!
