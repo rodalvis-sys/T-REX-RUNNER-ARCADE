@@ -59,5 +59,4 @@ Los datos se guardan en el motor interno de Electron. Si deseas resetear la tabl
 localStorage.removeItem('dino-arcade-top5');
 ```
 
----
-> **Desarrollado por Atoky.** > *Basado en el corredor de Chrome, rediseñado para la noche.*
+
