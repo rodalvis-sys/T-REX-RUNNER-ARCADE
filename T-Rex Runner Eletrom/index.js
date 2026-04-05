@@ -2358,7 +2358,6 @@
          * @param {number} distance Distance ran in pixels.
          */
         setHighScore: function (distance) {
-            distance = this.getActualDistance(distance);
             var highScoreStr = (this.defaultString +
                 distance).substr(-this.maxScoreUnits);
 
